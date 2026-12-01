@@ -1,3 +1,5 @@
+# Hydrogen · 本地 AI 学习台 / A Local AI Study Desk
+
 [中文](#zh) · [English](#en)
 
 <a id="zh"></a>
@@ -54,6 +56,10 @@ open Hydrogen.app          # macOS 独立窗口
 # 或者
 python3 server.py --open   # 用浏览器打开
 ```
+
+> 推荐用 GitHub Desktop 或命令行上传/克隆，以保留 `Hydrogen.app` 的可执行权限。通过网页拖拽上传时，可执行位可能丢失；如果下载后 App 无法启动，执行 `chmod +x Hydrogen.app/Contents/MacOS/Hydrogen start.command`。
+>
+> 当前 `Hydrogen.app` 是 Apple Silicon 构建；Intel Mac 可用 `python3 server.py --open` 运行。
 
 首次保存 API 设置后，程序会在项目根目录生成 `config.local.json`（权限 600）。这个文件已在 `.gitignore` 中，提交前请确认：
 
@@ -362,6 +368,10 @@ open Hydrogen.app          # macOS standalone window
 # or
 python3 server.py --open   # browser mode
 ```
+
+> Prefer GitHub Desktop or the command line so the executable bits on `Hydrogen.app` are preserved. A web drag-and-drop upload may lose them; if the downloaded app will not launch, run `chmod +x Hydrogen.app/Contents/MacOS/Hydrogen start.command`.
+>
+> The bundled `Hydrogen.app` is an Apple Silicon build. On Intel Macs, use `python3 server.py --open`.
 
 After you save API settings for the first time, Hydrogen creates `config.local.json` at the project root (mode 600). It is already listed in `.gitignore`. Before committing, check:
 
