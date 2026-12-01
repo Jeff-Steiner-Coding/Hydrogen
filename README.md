@@ -1,7 +1,3 @@
-# Hydrogen
-Hydrogen is a local-first AI study desk for the desktop. Chat with AI, teach an AI beginner, collect mistakes, and look up words offline. Bring your own OpenAI-compatible API key; notes, images, and progress stay on your device.
-# Hydrogen · 本地 AI 学习台 / A Local AI Study Desk
-
 [中文](#zh) · [English](#en)
 
 <a id="zh"></a>
